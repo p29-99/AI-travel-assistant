@@ -61,10 +61,14 @@ Launch the Streamlit application:
 streamlit run app.py
 ```
 
-## How It Works
+## Usage
+- Enter your travel destination.
+- Type YES to generate your final structured travel itinerary.
 
-1. Users interact with the travel assistant through the Streamlit interface.
-2. The chatbot collects destination, travel duration, budget, and activity preferences.
-3. The AI processes the conversation and generates a personalized itinerary.
-4. The final itinerary is structured using a Pydantic schema.
-
+## Output
+The chatbot generates a JSON itinerary containing:
+- Destination
+- Duration
+- Budget category
+- Core activities
+- Detailed daily itinerary
