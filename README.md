@@ -68,7 +68,3 @@ streamlit run app.py
 3. The AI processes the conversation and generates a personalized itinerary.
 4. The final itinerary is structured using a Pydantic schema.
 
-## Future Enhancements
-- Real-time weather integration.
-- Flight and hotel recommendations.
-- Interactive maps and destination recommendations.
